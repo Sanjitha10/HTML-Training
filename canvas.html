@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Creation</title>
+</head>
+<body>
+    <canvas id="Canvas" width="200" height="100"></canvas>
+    <script>
+        let d=document.getElementById("Canvas");
+        let ctx=d.getContext("2d");
+        ctx.fillStyle="pink";
+        ctx.fillRect(100,60,100,60);
+    </script>
+</body>
+</html>
